@@ -92,7 +92,7 @@ body {
     border-bottom: 1px solid #ddd;
 }
 
-/* Footer */
+
 .footer {
     text-align: center;
     background: #333;
@@ -101,7 +101,7 @@ body {
     margin-top: 20px;
 }
 
-/* Responsive Design */
+
 @media (max-width: 768px) {
     .container {
         flex-direction: column;
